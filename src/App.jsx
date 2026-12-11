@@ -613,7 +613,7 @@ export default function App() {
                   <div className="w-full md:w-auto flex flex-col items-center relative z-10">
                     <div className="w-40 h-40 rounded-full border-4 border-slate-800 shadow-2xl overflow-hidden mb-6 bg-slate-800 ring-4 ring-white/5 flex items-center justify-center relative">
                       <img
-                        src="/profile.jpg"
+                        src={`${import.meta.env.BASE_URL}profile.jpg`}
                         alt={t.cta.name}
                         className="w-full h-full object-cover relative z-10"
                         onError={(e) => {
